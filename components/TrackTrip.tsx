@@ -38,17 +38,17 @@ export default function TrackTrip({ navigation }: TrackTripProps) {
         <ScrollView horizontal showsHorizontalScrollIndicator={false}>
           <View style={styles.container1}>
             <StatBox
-              icon={require('../assets/distance1.png')}
+              icon={require('../assets/icons/distance1.png')}
               title="Total Distance"
               value="0.0 KM"
             />
             <StatBox
-              icon={require('../assets/timer.png')}
+              icon={require('../assets/icons/timer.png')}
               title="Total Time"
               value="0.0 HRS"
             />
             <StatBox
-              icon={require('../assets/destination1.png')}
+              icon={require('../assets/icons/destination1.png')}
               title="Current Destination"
               value="xyz"
             />
@@ -60,7 +60,7 @@ export default function TrackTrip({ navigation }: TrackTripProps) {
             <Text style={styles.sectionSubtitle}>Log your journey</Text>
             <TouchableOpacity style={styles.noTripsContainer} onPress={handleLogTrip}>
               <Image
-                source={require('../assets/steps.jpg')}
+                source={require('../assets/destinations/steps.jpg')}
                 style={styles.tripImage}
               />
               <Text style={styles.noTripsText}>No recent trips logged</Text>
