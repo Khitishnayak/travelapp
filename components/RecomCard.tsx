@@ -7,7 +7,7 @@ export default function RecomCard() {
             <ScrollView horizontal showsHorizontalScrollIndicator={false}>
                 <View>
                     <View>
-                        <Image source={require("../assets/kerala.jpg")} style={{width: 200, height: 150, borderRadius: 20, margin: 10}}/>
+                        <Image source={require("../assets/destinations/kerala.jpg")} style={{width: 200, height: 150, borderRadius: 20, margin: 10}}/>
                     </View>
                     <View style = {styles.text}>
                         <Text style={{fontWeight: "bold", fontSize: 16, marginLeft: 10}}>Kerala</Text>
@@ -15,7 +15,7 @@ export default function RecomCard() {
                 </View>
                 <View>
                     <View style = {styles.text}>
-                        <Image source={require("../assets/kerala.jpg")} style={{width: 200, height: 150, borderRadius: 20, margin: 10}}/>
+                        <Image source={require("../assets/destinations/kerala.jpg")} style={{width: 200, height: 150, borderRadius: 20, margin: 10}}/>
                     </View>
                     <View style = {styles.text}>
                         <Text style={{fontWeight: "bold", fontSize: 16, marginLeft: 10}}>Kerala</Text>
@@ -23,7 +23,7 @@ export default function RecomCard() {
                 </View>
                 <View>
                     <View style = {styles.text}>
-                        <Image source={require("../assets/kerala.jpg")} style={{width: 200, height: 150, borderRadius: 20, margin: 10}}/>
+                        <Image source={require("../assets/destinations/kerala.jpg")} style={{width: 200, height: 150, borderRadius: 20, margin: 10}}/>
                     </View>
                     <View style = {styles.text}>
                         <Text style={{fontWeight: "bold", fontSize: 16, marginLeft: 10}}>Kerala</Text>

@@ -51,31 +51,31 @@ export const PlaceData: Place[] = [
     {
         id:9,
         name:"vagamon",
-        image:require("../../assets/vagamon.jpg")
+        image:require("../../assets/destinations/vagamon.jpg")
     },
     {
         id:10,
         name:"varkala",
-        image:require("../../assets/varkala.jpg")
+        image:require("../../assets/destinations/varkala.jpg")
     },
     {
         id:11,
         name:"Wayanad",
-        image:require("../../assets/wayanad.jpg")
+        image:require("../../assets/destinations/wayanad.jpg")
     },
     {
         id:12,
         name:"kozhikode",//Kadalundi Bird Sanctuary
-        image:require("../../assets/kozhikode.jpg")
+        image:require("../../assets/destinations/kozhikode.jpg")
     },
     {
       id:13,
       name:"Kadathanadan Kalari & Navarasa Kathakali Centre",
-      image:require("../../assets/katak.jpg")
+      image:require("../../assets/destinations/katak.jpg")
     },
     {
       id:14,
       name:"Elephant Camp",
-      image:require("../../assets/elephant.jpg")
+      image:require("../../assets/destinations/elephant.jpg")
     }
 ];
