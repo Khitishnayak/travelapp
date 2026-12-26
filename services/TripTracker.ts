@@ -92,8 +92,6 @@ class TripTracker {
       this.clearWatch();
       return false;
     }
-
-    return true;
   }
 
   private clearWatch(): void {
