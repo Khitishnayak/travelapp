@@ -7,7 +7,7 @@ const STORAGE_KEYS = {
   USER: '@travelwise:user',
 };
 
-import { API_CONFIG, DEFAULT_SETTINGS } from '../config';
+import { API_CONFIG } from '../config';
 
 const API_ENDPOINT = API_CONFIG.baseUrl;
 
